@@ -122,9 +122,3 @@ mvn test
 ```
 
 39 тестов (JUnit 5): модели, сервисы, хранилище, CLI.
-
-## CI
-
-GitHub Actions (`.github/workflows/ci.yml`) на каждый push/PR:
-1. Устанавливает JDK 17
-2. Запускает `mvn clean verify`
